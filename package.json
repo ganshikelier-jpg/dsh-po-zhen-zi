@@ -1,7 +1,7 @@
 {
   "name": "dsh-po-zhen-zi",
   "version": "0.2.0",
-  "description": "三态诗意人格切换开关：群星 / 俳句 / 诗篇，为 dsh-go 原生界面注入写作人格。",
+  "description": "三态文风预设切换开关：群星 / 俳句 / 诗篇，为 dsh-go 原生界面提供可切换的写作文风。",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
@@ -25,7 +25,7 @@
     "type": "git",
     "url": "git+https://github.com/ganshikelier-jpg/dsh-po-zhen-zi.git"
   },
-  "keywords": ["dsh-plugin", "dsh-bundle", "dsh-go", "persona", "writing"],
+  "keywords": ["dsh-plugin", "dsh-bundle", "dsh-go", "preset", "writing"],
   "license": "MIT",
   "dsh": {
     "bundle": {
@@ -35,11 +35,11 @@
   "dshGo": {
     "v": 1,
     "title": { "zh": "破阵子", "en": "Po Zhen Zi" },
-    "icon": "bolt",
+    "icon": "write",
     "wants": [],
     "contributes": {
       "composer.strip": [
-        { "id": "pozhenzi-toggle", "icon": "bolt", "text": "破阵" }
+        { "id": "pozhenzi-toggle", "icon": "write", "text": "破阵" }
       ],
       "panels": [
         { "id": "disclaimer", "title": "使用声明", "icon": "info", "placement": ["session.tab", "features"], "presentation": "sheet" }

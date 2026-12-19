@@ -1,0 +1,49 @@
+{
+  "name": "dsh-po-zhen-zi",
+  "version": "0.1.0",
+  "description": "三态文风预设切换开关：群星 / 俳句 / 诗篇，为 dsh-go 原生界面提供可切换的写作文风。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "persona.md",
+    "full-persona.md",
+    "poems.json",
+    "cordis.patch.yml",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ganshikelier-jpg/dsh-po-zhen-zi.git"
+  },
+  "keywords": ["dsh-plugin", "dsh-bundle", "dsh-go", "preset", "writing"],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "破阵子", "en": "Po Zhen Zi" },
+    "icon": "write",
+    "wants": [],
+    "contributes": {
+      "composer.strip": [
+        { "id": "pozhenzi-toggle", "icon": "write", "text": "破阵" }
+      ],
+      "panels": [
+        { "id": "disclaimer", "title": "使用声明", "icon": "info", "placement": ["session.tab", "features"], "presentation": "sheet" }
+      ]
+    }
+  }
+}

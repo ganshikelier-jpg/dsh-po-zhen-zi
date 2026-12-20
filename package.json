@@ -25,8 +25,14 @@
     "type": "git",
     "url": "git+https://github.com/ganshikelier-jpg/dsh-po-zhen-zi.git"
   },
-  "keywords": ["dsh-plugin", "dsh-bundle", "dsh-go", "persona", "writing"],
-  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "dsh-go",
+    "persona",
+    "writing"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -34,15 +40,31 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "破阵子", "en": "Po Zhen Zi" },
+    "title": {
+      "zh": "破阵子",
+      "en": "Po Zhen Zi"
+    },
     "icon": "bolt",
     "wants": [],
     "contributes": {
       "composer.strip": [
-        { "id": "pozhenzi-toggle", "icon": "bolt", "text": "破阵" }
+        {
+          "id": "pozhenzi-toggle",
+          "icon": "bolt",
+          "text": "破阵"
+        }
       ],
       "panels": [
-        { "id": "disclaimer", "title": "使用声明", "icon": "info", "placement": ["session.tab", "features"], "presentation": "sheet" }
+        {
+          "id": "disclaimer",
+          "title": "使用声明",
+          "icon": "info",
+          "placement": [
+            "session.tab",
+            "features"
+          ],
+          "presentation": "sheet"
+        }
       ]
     }
   }

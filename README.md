@@ -1,3 +1,7 @@
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+> **许可说明**：本插件采用 MITNC-1.0。提示词思路源自 dsh-purge，上游 MIT 署名与非商用条款见 [NOTICE.md](NOTICE.md)，须保留。
+
 <p align="center"><strong>破阵子 · Po Zhen Zi</strong></p>
 
 轻量级「破甲」提示词注入开关，原生适配 dsh-go。输入框上方一个胶囊按钮，点一下切一态，状态条显示当前态名和一句古诗（每 30 秒轮换）。
